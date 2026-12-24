@@ -400,7 +400,7 @@ Catatan: Ada beberapa komponen yang mungkin terpasang pada distro Linux (seperti
 2. Masukkan [hostname dns](#cara-memilih-dns-yang-tepat) di kolom DNS tersebut.
 
 #### <ins><b>Bagaimana cara tau DNS-nya berhasil?</b></ins>  
-Pergi ke situs [DNSLeakTest](https://dnsleaktest.com) atau [BrowserLeaks](https://browserleaks.com/dns) untuk mengetes.  
+Pergi ke situs [DNSLeakTest](https://dnsleaktest.com) atau [BrowserLeaks](https://browserleaks.com/dns) atau [AnonymFlow DNS Leak Test](https://www.anonymflow.com/en/tools/dns-leak-test) (menampilkan resolver yang menjawab beserta ISP/ASN-nya) untuk mengetes.  
 Jika DNS ISP masih muncul daripada DNS yang sudah diubah, silahkan download [DNSCrypt](https://dnscrypt.info) atau [SimpleDNSCrypt](https://simplednscrypt.org).
 
 ## Jenis Aplikasi untuk menghilangkan DPI[🔝](#daftar-isi)
