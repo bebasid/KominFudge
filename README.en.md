@@ -399,7 +399,7 @@ Note: Some components that are installed on Linux distributions (like NetworkMan
 2. Type the [DNS hostname](#choosing-the-right-dns) on the DNS column.
 
 #### <ins><b>How to determine if the DNS is properly configured?</b></ins>  
-Go to [DNSLeakTest](https://dnsleaktest.com) or [BrowserLeaks](https://browserleaks.com/dns) for testing.
+Go to [DNSLeakTest](https://dnsleaktest.com) or [BrowserLeaks](https://browserleaks.com/dns) or [AnonymFlow DNS Leak Test](https://www.anonymflow.com/en/tools/dns-leak-test) (shows which resolvers answer and their ISP/ASN) for testing.
 If the ISP DNS is being shown instead of one you have already set, you can download [DNSCrypt](https://dnscrypt.info) or [SimpleDNSCrypt](https://simplednscrypt.org).
 
 ## Applications to eliminate DPI[🔝](#navigation)
